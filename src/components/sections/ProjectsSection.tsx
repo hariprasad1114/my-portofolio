@@ -7,13 +7,13 @@ import { Button } from '@/components/ui/button';
 const projects = [
   {
     id: 1,
-    title: 'Neural Art Generator',
-    description: 'An AI-powered application that transforms photos into stunning artwork using deep learning models. Features real-time style transfer and multiple artistic filters.',
+    title: 'Asha Ai',
+    description: 'An AI-Chatbot that you question to chabot.',
     tags: ['Python', 'TensorFlow', 'React', 'FastAPI'],
     category: 'AI',
-    gradient: 'from-[#ff6b6b] to-[#ffd93d]',
-    link: '#',
-    github: '#',
+    gradient: '',
+    link: 'ashaai-student-helper.vercel.app',
+    github: 'https://github.com/hariprasad1114/ashaai-student-helper',
   },
   {
     id: 2,
@@ -23,17 +23,17 @@ const projects = [
     category: 'Web',
     gradient: 'from-[#00d4ff] to-[#0099ff]',
     link: '#',
-    github: '#',
+    github: 'https://github.com/hariprasad1114',
   },
   {
     id: 3,
-    title: 'CryptoTrack Pro',
-    description: 'Real-time cryptocurrency tracking dashboard with advanced analytics, portfolio management, and AI-driven price predictions.',
+    title: 'FileNext',
+    description: 'The real time web app that you can upload you projects and files and make them also a share ',
     tags: ['Next.js', 'TypeScript', 'GraphQL', 'WebSocket'],
-    category: 'Fintech',
+    category: 'Website',
     gradient: 'from-[#ffd700] to-[#ff8c00]',
-    link: '#',
-    github: '#',
+    link: 'https://j6ilexow2nxfu.mocha.app/',
+    github: 'https://github.com/hariprasad1114/FileNext',
   },
   {
     id: 4,
@@ -43,7 +43,7 @@ const projects = [
     category: 'IoT',
     gradient: 'from-[#00ff88] to-[#00cc66]',
     link: '#',
-    github: '#',
+    github: 'https://github.com/hariprasad1114',
   },
 ];
 

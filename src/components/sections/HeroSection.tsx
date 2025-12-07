@@ -64,7 +64,7 @@ export const HeroSection = () => {
           className="flex justify-center gap-6"
         >
           {[
-            { icon: Github, href: '#', label: 'GitHub' },
+            { icon: Github, href: 'https://github.com/hariprasad1114', label: 'GitHub' },
             { icon: Linkedin, href: '#', label: 'LinkedIn' },
             { icon: Mail, href: '#', label: 'Email' },
           ].map(({ icon: Icon, href, label }) => (

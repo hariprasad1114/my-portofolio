@@ -23,13 +23,13 @@ export const ContactSection = () => {
   };
 
   const contactInfo = [
-    { icon: MapPin, label: 'Location', value: 'San Francisco, CA' },
+    { icon: MapPin, label: 'Location', value: 'Cuddapah,Andhra pradesh,India' },
     { icon: Mail, label: 'Email', value: 'hello@alexchen.dev' },
-    { icon: Phone, label: 'Phone', value: '+1 (555) 123-4567' },
+    { icon: Phone, label: 'Phone', value: '+91 9346586398' },
   ];
 
   const socialLinks = [
-    { icon: Github, href: '#', label: 'GitHub' },
+    { icon: Github, href: 'https://github.com/hariprasad1114', label: 'GitHub' },
     { icon: Linkedin, href: '#', label: 'LinkedIn' },
     { icon: Twitter, href: '#', label: 'Twitter' },
   ];

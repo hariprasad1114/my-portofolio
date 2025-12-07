@@ -6,12 +6,12 @@ import { Code2, Rocket, Palette, Brain } from 'lucide-react';
 const highlights = [
   {
     icon: Code2,
-    title: '5+ Years',
+    title: '1.5+ Years',
     description: 'Building web applications',
   },
   {
     icon: Rocket,
-    title: '50+ Projects',
+    title: '30+ Projects',
     description: 'Successfully delivered',
   },
   {
