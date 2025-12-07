@@ -11,7 +11,7 @@ export const Footer = () => {
             whileInView={{ opacity: 1 }}
             className="text-muted-foreground text-sm flex items-center gap-1"
           >
-            Built with <Heart className="w-4 h-4 text-destructive fill-destructive" /> by Alex Chen
+            Built with <Heart className="w-4 h-4 text-destructive fill-destructive" /> by Hari Prasad Goud
           </motion.div>
           <motion.div
             initial={{ opacity: 0 }}

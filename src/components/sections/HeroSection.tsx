@@ -28,7 +28,7 @@ export const HeroSection = () => {
           className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight"
         >
           <span className="block text-foreground">Hi, I'm</span>
-          <span className="gradient-text glow-text">Alex Chen</span>
+          <span className="gradient-text glow-text">Hari Prasad Goud</span>
         </motion.h1>
 
         <motion.p
