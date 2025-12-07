@@ -24,7 +24,7 @@ export const ContactSection = () => {
 
   const contactInfo = [
     { icon: MapPin, label: 'Location', value: 'Cuddapah,Andhra pradesh,India' },
-    { icon: Mail, label: 'Email', value: 'hello@alexchen.dev' },
+    { icon: Mail, label: 'Email', value: 'harigoud@006@gmail.com' },
     { icon: Phone, label: 'Phone', value: '+91 9346586398' },
   ];
 
